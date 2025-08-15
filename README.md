@@ -13,11 +13,12 @@ Bu proje, İstanbul PM2.5 hava kalitesi verilerini kullanarak gelecekteki PM2.5 
 git clone <repo-url>
 cd <repo-folder>
 pip install -r requirements.txt
+```
 
 ## Kullanım
 ```bash
-
 python main.py
+```
 
 ## Sonuçlar
 Test setinde elde edilen performans (mevcut model):
